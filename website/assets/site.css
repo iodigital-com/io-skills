@@ -554,18 +554,15 @@ main:focus {
   margin-top: 0.22rem;
 }
 .cards,
-.guide-grid,
-.principles {
+.guide-grid {
   display: grid;
   gap: 1rem;
 }
-.cards,
-.principles {
+.cards {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .cards,
-.guide-grid,
-.principles {
+.guide-grid {
   margin: 1.6rem 0 0;
 }
 .skill-card,
@@ -597,15 +594,13 @@ main:focus {
   font-weight: 600;
 }
 .skill-card h3,
-.guide-card h3,
-.principles h3 {
+.guide-card h3 {
   margin: 1rem 0 0.58rem;
   font-size: 1.24rem;
   font-weight: 500;
 }
 .skill-card p,
-.guide-card p,
-.principles p {
+.guide-card p {
   color: var(--io-muted);
   font-size: 0.95rem;
   line-height: 1.6;
@@ -616,20 +611,6 @@ main:focus {
   padding-top: 1.15rem;
   margin-top: auto;
   overflow-wrap: anywhere;
-}
-.dark-band {
-  background: var(--io-ink);
-  color: #fff;
-}
-.principles {
-  gap: 2.5rem;
-  margin-top: 2rem;
-}
-.principles svg {
-  color: var(--io-pink);
-}
-.principles p {
-  color: var(--io-light);
 }
 .guide-grid {
   grid-template-columns: 1fr 1fr;
@@ -981,15 +962,11 @@ main:focus {
   }
   .loop-grid,
   .guide-grid,
-  .principles,
   .reading-layout {
     grid-template-columns: 1fr;
   }
   .loop-grid {
     gap: 1.75rem;
-  }
-  .principles {
-    gap: 1.5rem;
   }
   .side {
     position: static;

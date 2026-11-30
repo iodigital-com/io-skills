@@ -20,7 +20,7 @@
   "promptLabel": "Voorbeeldprompt",
   "copyPrompt": "Kopieer prompt",
   "workflowTitle": "Van briefing tot release.",
-  "workflowIntro": "De twee lussen kunnen tegelijk lopen. Terwijl je met de klant de spec aanscherpt, kan het team een eerder afgesproken onderdeel al bouwen en testen.",
+  "workflowIntro": "De twee lussen kunnen tegelijk lopen. Terwijl de klant een voorstel beoordeelt, kan het team een eerder afgesproken onderdeel al bouwen en testen.",
   "skillsPerStep": "Skills per stap",
   "phaseTriggers": ["Bij een nieuwe klantvraag", "Zodra het doel duidelijk is", "Bij vragen over de bediening", "Na akkoord op de spec", "Vóór je gedrag wijzigt", "Bij de releasebeslissing"],
   "workflowLoops": [
@@ -39,12 +39,6 @@
   },
   "featuredTitle": "Skills voor je volgende taak.",
   "fullCatalog": "Alle {count} skills",
-  "whyTitle": "Hoe de spec het team helpt",
-  "why": [
-    ["Eén afspraak in Git", "Een besluit uit een demo krijgt eerst een plek in de spec. Het team kan later terugvinden welk gedrag bij de release hoort."],
-    ["Dezelfde situatie voor iedereen", "Tijdens de review slaat de klant een concept op en opent het opnieuw. Het team kijkt mee en ziet of de laatste wijziging inderdaad bewaard is."],
-    ["Een controle per afspraak", "Een acceptatievoorbeeld beschrijft wat iemand moet kunnen zien of doen. Het team gebruikt datzelfde voorbeeld bij het bouwen, testen en reviewen."]
-  ],
   "guidesTitle": "Probeer de werkwijze uit.",
   "guidesIntro": "Volg een functionaliteit van briefing tot oplevering. Begin in een nieuw project of voeg de functionaliteit toe aan een bestaande applicatie. Beide tutorials gebruiken dezelfde productvergelijker als voorbeeld.",
   "tutorialAction": "Volg de tutorial",

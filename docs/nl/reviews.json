@@ -1,23 +1,29 @@
 {
-  "label": "Reviewen",
-  "title": "Vier vragen vóór de release.",
-  "intro": "Een gebruiker slaat een persoonlijk concept op om er later aan verder te werken. Wat controleer je voor de release?",
+  "label": "Review door specialisten",
+  "title": "Bereid de release voor met vier specialistische blikken",
+  "intro": "Bekijk een wijziging vóór de release vanuit verschillende invalshoeken. Deze vier skills brengen elk hun eigen expertise in. De vragen hieronder zijn voorbeelden van controles die daarbij aan bod kunnen komen.",
+  "exampleLabel": "Voorbeeldvraag",
+  "cta": "Bekijk de skill Release voorbereiden",
   "questions": {
     "code-review-and-quality": {
       "label": "Codekwaliteit",
-      "question": "Staat de laatste opgeslagen tekst er nog als je het concept sluit en opnieuw opent?"
+      "perspective": "Beoordeel of de uitwerking klopt, onderhoudbaar is en geen risico's introduceert voor de release.",
+      "question": "Bevat het opgeslagen concept nog de laatste wijzigingen van de gebruiker nadat die het sluit en opnieuw opent?"
     },
     "accessibility-engineering": {
       "label": "Toegankelijkheid",
-      "question": "Meldt een schermlezer dat het concept is opgeslagen zonder dat de gebruiker naar de bevestiging hoeft te zoeken?"
+      "perspective": "Controleer of ook mensen met hulptechnologie de wijziging en de bijbehorende feedback kunnen begrijpen.",
+      "question": "Meldt een schermlezer dat het concept is opgeslagen?"
     },
     "security-and-hardening": {
       "label": "Beveiliging",
-      "question": "Controleert de server bij het openen en opslaan of het concept van de aangemelde gebruiker is?"
+      "perspective": "Onderzoek of de wijziging informatie kan blootstellen of veranderen zonder de juiste toegangsrechten.",
+      "question": "Controleert de server of een concept van de aangemelde gebruiker is voordat het wordt geopend of opgeslagen?"
     },
     "performance-optimization": {
       "label": "Prestaties",
-      "question": "Hoelang duurt het op een trage verbinding voordat de gebruiker ziet dat het concept is opgeslagen?"
+      "perspective": "Bekijk hoe de wijziging reageert onder minder gunstige omstandigheden.",
+      "question": "Hoe snel krijgt de gebruiker op een trage verbinding de bevestiging dat het concept is opgeslagen?"
     }
   }
 }

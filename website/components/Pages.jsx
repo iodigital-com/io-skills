@@ -2,11 +2,9 @@ import {
   ArrowRight,
   BookOpen,
   Boxes,
-  ClipboardList,
   CornerUpLeft,
   GitBranch,
   Layers,
-  PanelsTopLeft,
   Terminal,
 } from 'lucide-react'
 import { readArticle } from '../content.mjs'
@@ -189,23 +187,6 @@ export function Home({ lang }) {
           {featuredIds.map((id) => (
             <SkillCard key={id} lang={lang} copy={copy} skill={skills.find((s) => s.id === id)} />
           ))}
-        </div>
-      </section>
-      <section className="section dark-band">
-        <div className="shell">
-          <h2>{copy.whyTitle}</h2>
-          <div className="principles">
-            {copy.why.map(([title, body], i) => {
-              const Icon = [GitBranch, PanelsTopLeft, ClipboardList][i]
-              return (
-                <div key={title}>
-                  <Icon size={24} />
-                  <h3>{title}</h3>
-                  <p>{body}</p>
-                </div>
-              )
-            })}
-          </div>
         </div>
       </section>
       <ReviewSection lang={lang} />

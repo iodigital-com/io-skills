@@ -20,7 +20,7 @@
   "promptLabel": "Example prompt",
   "copyPrompt": "Copy prompt",
   "workflowTitle": "From brief to release.",
-  "workflowIntro": "The two loops can run at the same time. While you refine the spec with the client, the team can build and test a part you’ve already agreed on.",
+  "workflowIntro": "The two loops can run at the same time. While the client reviews a proposal, the team can build and test a part you’ve already agreed on.",
   "skillsPerStep": "Skills by step",
   "phaseTriggers": ["When a request is still open", "Once the goal is clear", "When an interaction raises questions", "Once the spec is agreed", "Before changing behaviour", "At the release decision"],
   "workflowLoops": [
@@ -39,12 +39,6 @@
   },
   "featuredTitle": "Skills for your next task.",
   "fullCatalog": "All {count} skills",
-  "whyTitle": "How the spec helps the team",
-  "why": [
-    ["A decision recorded in Git", "A decision from a demo goes into the spec first. The team can trace the agreed behaviour to the release that implements it."],
-    ["The same situation for everyone", "During the review, the client saves a draft and reopens it. The team can see whether the last edit is still there."],
-    ["A check for each agreement", "An acceptance example describes what someone should see or do. The team uses that same example to build, test and review the change."]
-  ],
   "guidesTitle": "Try the workflow.",
   "guidesIntro": "Follow a feature from brief to release. Start a new project or add the feature to an existing application. Both tutorials use the same product comparison screen as their example.",
   "tutorialAction": "Follow the tutorial",

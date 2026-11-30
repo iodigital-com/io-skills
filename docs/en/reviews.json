@@ -1,23 +1,29 @@
 {
-  "label": "Review",
-  "title": "Four questions before release.",
-  "intro": "A user saves a private draft to finish later. What do you check before release?",
+  "label": "Specialist review",
+  "title": "Prepare to ship with four specialist perspectives",
+  "intro": "Before a release, review the change from several angles. These four skills bring different expertise to the discussion. The questions below are examples of the checks each perspective can raise.",
+  "exampleLabel": "Example question",
+  "cta": "Explore release preparation",
   "questions": {
     "code-review-and-quality": {
       "label": "Code quality",
-      "question": "Is the last saved edit still there when you close the draft and reopen it?"
+      "perspective": "Review the implementation for correctness, maintainability and risks that could affect the release.",
+      "question": "Does the saved draft still contain the user's latest changes after they close and reopen it?"
     },
     "accessibility-engineering": {
       "label": "Accessibility",
-      "question": "Does a screen reader announce that the draft was saved without the user having to find the confirmation?"
+      "perspective": "Check whether people using assistive technology can understand the change and its feedback.",
+      "question": "Does a screen reader announce that the draft was saved?"
     },
     "security-and-hardening": {
       "label": "Security",
-      "question": "When someone opens or saves a draft, does the server check that it belongs to the signed-in user?"
+      "perspective": "Look for ways the change could expose or alter information without the right authorization.",
+      "question": "Does the server check that a draft belongs to the signed-in user before opening or saving it?"
     },
     "performance-optimization": {
       "label": "Performance",
-      "question": "On a slow connection, how long does it take for the user to see that the draft has been saved?"
+      "perspective": "Consider how the change responds under slower or more constrained conditions.",
+      "question": "On a slow connection, how quickly does the user get confirmation that the draft was saved?"
     }
   }
 }
