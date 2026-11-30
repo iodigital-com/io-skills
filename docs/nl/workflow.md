@@ -19,9 +19,11 @@ Vraag de klant wat iemand vandaag probeert te doen, waar die persoon vastloopt e
 
 ## Specificeren
 
-Geef [spec-driven-development](skills/spec-driven-development.md) de bevestigde briefing. Beschrijf het gewenste gedrag, wat buiten de wijziging valt en één voorbeeld waaraan de klant kan zien dat de functionaliteit werkt. Gebruik bij een bestaand project [context-engineering](skills/context-engineering.md) om de betrokken code, afspraken en tests te vinden.
+Geef [spec-driven-development](skills/spec-driven-development.md) de bevestigde briefing. Beschrijf voor wie je bouwt, wat die persoon straks kan en wat buiten deze versie valt. Leg ook vast aan welke randvoorwaarden (constraints) de oplossing moet voldoen, welke technische keuzes al vastliggen en hoe je succes toetst.
 
-Stel dat een gebruiker een formulier later wil afmaken. Een toetsbare afspraak is dan “Als ik een concept opsla en morgen opnieuw open, staan mijn antwoorden er nog.” De klant kan aangeven of dit de bedoeling is. Het team weet wat het straks moet testen.
+Stel dat iemand een formulier later wil afmaken. Een randvoorwaarde kan zijn dat alleen de eigenaar het concept mag lezen. Gebruikt het project al een opslagdienst voor privéconcepten, neem dan in de spec op dat het team die hergebruikt. Maak het succescriterium zichtbaar met een voorbeeld. Sla ‘Maandag testen’ op, meld je af en open het concept de volgende dag met hetzelfde account. De tekst staat er nog. Open dezelfde link met een ander account en controleer dat de tekst verborgen blijft.
+
+Gebruik bij een bestaand project [context-engineering](skills/context-engineering.md) om de betrokken code, afspraken en tests te vinden. Op de skillpagina zie je [wat er in een spec staat](skills/spec-driven-development.md#wat-staat-er-in-een-spec), met een uitgewerkt voorbeeld.
 
 ## Prototype toetsen
 

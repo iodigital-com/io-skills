@@ -11,7 +11,7 @@
   "language": "Taal",
   "heroTopic": "Spec-driven development",
   "heroTitle": ["Engineering-skills", "voor AI-agents."],
-  "heroIntro": "Geef je AI-agent de werkwijze van je projectteam mee. Leg samen vast wat een feature moet doen en gebruik diezelfde afspraken om te bouwen en te testen.",
+  "heroIntro": "Geef je AI-agent de werkwijze van je projectteam mee. In een spec leg je vast wat je bouwt, welke grenzen en technische keuzes gelden en hoe je toetst of de feature werkt.",
   "browse": "Bekijk de skills",
   "copy": "Kopiëren",
   "copied": "Gekopieerd",

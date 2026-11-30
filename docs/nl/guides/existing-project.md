@@ -4,9 +4,9 @@ Zo voeg je een feature toe aan een bestaande website: zoek de geldende afspraken
 
 Wobble Wheel is in dit voorbeeld een kinderfietsenwinkel die koplampen, fietstassen en fietssloten verkoopt. De webshop heeft voor elk artikel een productpagina, een werkende winkelmand en een checkout. Wie nu de details van twee producten wil afwegen, moet tussen twee pagina’s wisselen. De klant wil dat een bezoeker in elke categorie twee verschillende modellen naar keuze kan vergelijken, ook als het assortiment groeit.
 
-Een ouder fietst met haar kind naar school voordat het goed licht is. Samen kiezen ze een koplamp. De Stad 400 kost €39 en geeft 400 lumen gedurende twee uur op de hoogste stand. De Route 800 kost €69 en geeft 800 lumen gedurende drie uur op die stand. Ze wil weten wat ze voor €30 extra krijgt. Voor de brooddoos en de regenjas maakt ze een andere afweging. Waar past de tas op de fiets en hoeveel kan erin?
+Een webshopbezoeker wil weten of een duurder product beter past bij wat die zoekt. Welke eigenschappen daarbij tellen, verschilt per categorie. Bij een lamp kan de brandduur de doorslag geven, bij een tas de inhoud.
 
-De [ingevulde briefing](briefing.md) bevat de negen voorbeeldproducten en de gegevens die per categorie worden vergeleken.
+De [ingevulde briefing](briefing.md) bevat de voorbeeldproducten, hun prijzen en de eigenschappen die bezoekers per categorie willen vergelijken.
 
 In deze demo kun je een bestelling proberen in de iO-shell. In je eigen project kun je het afgesproken gedrag ook rechtstreeks testen. Controleer bijvoorbeeld of het model dat de bezoeker kiest in de winkelmand verschijnt. Wil je de aankoop samen met de klant doorlopen, dan kun je daarvoor ook een testversie van de bestaande webshop gebruiken.
 
@@ -26,35 +26,35 @@ Gebruik context-engineering. Volg in onze webshop een bestaande aankoop vanaf de
 
 [Bekijk voorbeeldoutput · huidige kooproute en beschikbare productgegevens](/prototypes/bike-shop/index.html?lang=nl&screen=catalog&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=context)
 
-Noteer de build en de geraadpleegde documentversie. Vind je voor een koplamp alleen een veld “up to 8 hours”, vraag de klant op welke stand die tijd is gemeten. In de briefing betreffen alle tijden de hoogste stand.
+Noteer de build en de geraadpleegde documentversie. Staat er bij een product een brandduur zonder meetstand, vraag de klant dan op welke stand die tijd is gemeten. Zo weet je of je de waarden naast elkaar kunt zetten.
 
-## Achterhaal welke keuze de fietser wil maken
+## Achterhaal welke keuze de webshopbezoeker wil maken
 
 Gebruik [interview-me](../skills/interview-me.md) als “producten vergelijken” nog de hele briefing is. Laat de klant de vraag beantwoorden vanuit een situatie aan de toonbank.
 
 ```prompt
-Gebruik interview-me. Ik speel de klant die de webshop laat uitbreiden. Een ouder zoekt met haar kind een koplamp voor donkere schoolochtenden en een tas voor de brooddoos. Vraag me één ding tegelijk. Hoe begint ze in beide gevallen, welke eigenschappen helpen haar kiezen en wat wil ze na het vergelijken doen? Bespreek ook hoe ze een slot kiest. Vat de gewenste eerste versie en open vragen samen.
+Gebruik interview-me. Ik speel de klant die de webshop laat uitbreiden. Vraag me naar een recente aankoop waarbij een bezoeker tussen twee producten twijfelde. Welke informatie gaf de doorslag? Vraag daarna naar een aankoop uit een andere categorie. Stel één vraag tegelijk en vat samen wat de bezoeker na het vergelijken wil doen, wat de eerste versie moet kunnen en welke vragen nog openstaan.
 ```
 
 [Bekijk voorbeeldoutput · briefing voor de productvergelijker](/prototypes/bike-shop/index.html?lang=nl&screen=catalog&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=briefing)
 
-De klant bevestigt dat prijs voor elk product telt. Bij lampen vergelijkt de fietser ook lumen en brandduur op de hoogste stand, bij tassen inhoud en bevestigingsplaats, bij sloten type en lengte. In de eerste versie kiest de fietser twee verschillende modellen uit dezelfde categorie. Drie tegelijk blijft een open vraag.
+De klant bevestigt dat de bezoeker in de eerste versie twee verschillende producten uit één categorie kiest. Prijs telt voor elk product. De andere eigenschappen komen uit de briefing en verschillen per categorie. Drie producten tegelijk vergelijken blijft een open vraag.
 
 ## Leg de nieuwe afspraak vast in de projectspec
 
 Gebruik [spec-driven-development](../skills/spec-driven-development.md) zodra de klant het vergelijken van twee modellen goedkeurt. De bestaande analyse beschrijft hoe je vanaf een productpagina bestelt. Leg in de spec vast dat je straks ook vanuit de vergelijking kunt bestellen en dat beide routes hetzelfde artikel in de mand moeten leggen.
 
 ```prompt
-Gebruik spec-driven-development. Leg de goedgekeurde feature ‘Compare two different models from the same category’ vast in onze Engelstalige Git-spec. Gebruik de negen voorbeeldproducten uit de briefing. Beschrijf de selectie bij nul, één en twee modellen, het weghalen van een selectie en de rijen per categorie. Laat een acceptatievoorbeeld vanaf ‘Front lights’ uitkomen op 1× Route 800 van €69 op de bevestiging. Laat een tweede voorbeeld Frame 2 en Stuur 5 vergelijken op prijs, liters en bevestiging. Controleer ook de bestaande aankoop via een productpagina. Verwijs naar de eerdere analyse en noteer de open vraag over drie tegelijk.
+Gebruik spec-driven-development. Leg in onze Engelstalige productspec in Git vast hoe een webshopbezoeker twee producten uit één categorie vergelijkt en er één bestelt. Beschrijf wat er mogelijk is bij nul, één en twee geselecteerde producten en hoe de bezoeker een keuze vervangt. Werk met de gegevens uit de briefing twee acceptatievoorbeelden uit. Volg in het eerste het gekozen product van de vergelijking tot op de bestelbevestiging. Toon in het tweede welke vergelijkingsrijen veranderen bij een andere categorie. Controleer ook de bestaande kooproute via de productpagina. Verwijs naar de eerdere analyse en noteer als open vraag of bezoekers drie producten tegelijk willen vergelijken.
 ```
 
 [Bekijk voorbeeldoutput · productspec met een voorbeeldbestelling vanuit de vergelijking](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=spec)
 
-Controleer de spec met de [productgegevens uit de briefing](briefing.md). Controleer of de keuze uit de vergelijking op de bestelbevestiging terugkomt met het juiste aantal en de juiste prijs. Voor de koplamp met drie uur brandduur verwacht je **1 × Route 800 à €69**. Staat de spec in een aparte repository, link dan de afgesproken commit bij de implementatietaak.
+Toets de spec met de [productgegevens uit de briefing](briefing.md). Noteer vooraf de prijs van het product dat je wilt bestellen. Na je keuze moeten de mand en de bevestiging allebei één exemplaar van dat product tegen die prijs tonen. Staat de spec in een aparte repository, link dan de afgesproken commit bij de implementatietaak.
 
 ## Ontwerp de selectie en vergelijking voor een telefoon
 
-Gebruik [design-spec](../skills/design-spec.md) als duidelijk is *wat* de fietser moet kunnen en je met de klant wilt bespreken *waar* de fietser moet tikken.
+Gebruik [design-spec](../skills/design-spec.md) als duidelijk is wat een webshopbezoeker wil doen en je met de klant wilt bespreken waar de bijbehorende acties op een telefoon komen.
 
 ```prompt
 Gebruik design-spec met de goedgekeurde spec en de bestaande categoriekaart. Schrijf de designspec in het Engels. Schets op telefoonbreedte de categorie zonder selectie, met één gekozen model en met twee verschillende modellen geselecteerd. Toon hoe je een keuze vervangt. Schets de vergelijking eerst voor de koplampen, daarna voor twee tassen. Houd de prijs, de twee categorie-eigenschappen en de bestelknop bij hetzelfde product. Hergebruik onze bestaande bestelknop en wijs aan welke product-ID ze doorgeeft.
@@ -62,19 +62,19 @@ Gebruik design-spec met de goedgekeurde spec en de bestaande categoriekaart. Sch
 
 [Bekijk voorbeeldoutput · telefoonschets met een bestelknop per model](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=design)
 
-Vraag een collega in de telefoonschets de bestelknop aan te wijzen voor de koplamp die het langst meegaat op de hoogste stand. Laat de collega die knop in de demo gebruiken. In de mand moet één exemplaar van die lamp staan, de Route 800 van €69.
+Vraag een collega in de telefoonschets een product te kiezen en de bijbehorende bestelknop aan te wijzen. Laat de collega die knop in de demo gebruiken. Toont de mand één exemplaar van het gekozen product met dezelfde prijs als in de vergelijking?
 
 ## Bespreek de feature in het klikbare prototype
 
-Vraag de klant welke lamp die voor de vroege schoolrit zou kiezen en waarom. Laat de klant die keuze zelf in de mand leggen. Gebruik [prototype-shell](../skills/prototype-shell.md) wanneer je dit met de componenten van je eigen project wilt uitproberen.
+Laat de klant in het prototype twee producten vergelijken, vertellen welke eigenschap de doorslag geeft en het gekozen product in de mand leggen. Gebruik [prototype-shell](../skills/prototype-shell.md) wanneer je dit met de componenten van je eigen project wilt uitproberen.
 
 ```prompt
-Gebruik prototype-shell om de nieuwe vergelijker in onze projectkopie uit te werken. Begin op de winkelpagina en laat een bezoeker in elk van de drie categorieën twee producten kiezen. Toon hun eigen kenmerken en sluit de bestelknoppen aan op de bestaande mand en lokale testcheckout. Geef me een deelbare telefoonweergave met Stad 400 en Route 800 en laat me vanuit de winkel een ander paar proberen.
+Gebruik prototype-shell om de nieuwe vergelijker in onze projectkopie uit te werken. Begin op de winkelpagina en laat een bezoeker in iedere categorie twee producten kiezen. Toon de kenmerken uit de briefing en sluit de bestelknoppen aan op de bestaande mand en lokale testcheckout. Geef me een deelbare telefoonweergave met de twee producten uit het eerste acceptatievoorbeeld en laat me vanuit de winkel een ander paar proberen.
 ```
 
 [Bekijk voorbeeldoutput · vergelijk de brandduur van twee koplampen op een telefoon](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project)
 
-Kies ‘Copy situation link’ bij de koplampvergelijking. Open de gekopieerde link en controleer of dezelfde twee lampen naast elkaar staan. [Kies vervolgens twee fietstassen](/prototypes/bike-shop/index.html?lang=nl&screen=catalog&role=cyclist&state=ready&record=bags&format=phone&scenario=buy-light&tutorial=existing-project). Selecteer de frametas van 2 liter (Frame 2) en de stuurtas van 5 liter (Stuur 5). Open de vergelijking en kies ‘Add to basket’ onder de stuurtas. Controleer of de mand één Stuur 5 van €49 bevat.
+Kies ‘Copy situation link’ bij de vergelijking. Open de gekopieerde link en controleer of dezelfde twee producten naast elkaar staan. [Probeer een andere categorie](/prototypes/bike-shop/index.html?lang=nl&screen=catalog&role=cyclist&state=ready&record=bags&format=phone&scenario=buy-light&tutorial=existing-project). Kies daar twee producten. Tik in de vergelijking op ‘Add to basket’ onder het product dat je wilt bestellen. Controleer of de mand één exemplaar van dat product bevat voor de getoonde prijs.
 
 ## Maak de uitleg voor de klant
 
@@ -105,7 +105,7 @@ Laat bij de eerste demonstratie de klant zelf twee modellen kiezen. Vergelijk ee
 Gebruik [incremental-implementation](../skills/incremental-implementation.md) en [test-driven-development](../skills/test-driven-development.md) zodra het plan is goedgekeurd.
 
 ```prompt
-Gebruik incremental-implementation en test-driven-development. Begin met een falende test voor twee gekozen lampen en voor Frame 2 tegenover Stuur 5. Controleer dat een willekeurig paar binnen de categorie de juiste gegevens toont. Bouw daarna de koppeling met de mand. Toets 1× Route 800 van €69 en, vanuit een lege mand, 1× Stuur 5 van €49 tot op de testbevestiging. Draai ook de bestaande tests voor toevoegen vanaf een productpagina.
+Gebruik incremental-implementation en test-driven-development. Begin met een falende test die twee producten uit één categorie vergelijkt. Herhaal de test met een paar uit een andere categorie. Controleer voor elk paar de getoonde eigenschappen en waarden aan de hand van de briefing. Sluit daarna de mand aan. Bestel per paar één product vanuit een lege mand. Controleer of mand en testbevestiging één exemplaar van het gekozen product tegen de prijs uit de briefing tonen. Draai ook de bestaande tests voor toevoegen vanaf een productpagina.
 ```
 
 [Bekijk voorbeeldoutput · tests van de nieuwe en bestaande kooproutes](/prototypes/bike-shop/index.html?lang=nl&screen=basket&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=test-existing)

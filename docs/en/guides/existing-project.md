@@ -4,9 +4,9 @@ Add a feature to a live site by finding the existing agreements in the code and 
 
 Wobble Wheel is a fictional children’s bike shop selling front lights, bike bags and bike locks. The webshop has a page for each product, a working basket and checkout. Visitors have to switch between product pages to weigh up two models. The client wants visitors to compare any two distinct models in a category as the range grows.
 
-A parent rides to school with her child before it gets light. They are choosing a front light together. The Stad 400 costs €39 and delivers 400 lumens for two hours on the highest setting. The Route 800 costs €69 and delivers 800 lumens for three hours on that setting. She wants to see what the extra €30 buys her. Choosing a bag for a lunchbox and a raincoat raises different questions. Where does it fit on the bike and how much will it hold?
+A shopper wants to know whether the more expensive product is a better fit. The attributes that matter depend on the category. Run time might decide the choice between two lights, while capacity might decide the choice between two bags.
 
-The [completed brief](briefing.md) lists the nine sample products and the attributes compared in each category.
+The [completed brief](briefing.md) lists the sample products, their prices and the attributes visitors want to compare in each category.
 
 In this demo you can try a purchase in the iO shell. In your own project you can also test the agreed behaviour directly. For example, check that the model the shopper selects appears in the basket. To walk through the purchase with the client, you could use a test version of the existing shop.
 
@@ -26,35 +26,35 @@ Use context-engineering. Trace an existing purchase from the shop through catego
 
 [View example output · current shopping journey and available product data](/prototypes/bike-shop/index.html?lang=en&screen=catalog&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=context)
 
-Record the build and document version. If the only run-time field for a light says “up to 8 hours”, ask the client which setting was used. All run times in the brief refer to the highest setting.
+Record the build and document version. If a product lists a run time without a setting, ask the client which setting was used. That tells you whether the figures can be compared.
 
-## Understand the choice the cyclist wants to make
+## Understand the choice the shopper wants to make
 
 Use [interview-me](../skills/interview-me.md) if “compare products” is the entire brief. Ask the client to answer with an actual conversation from the shop in mind.
 
 ```prompt
-Use interview-me. I’m the client commissioning the new feature. A parent and her child are looking for a light for dark school mornings and a bag for a lunchbox. Ask me one question at a time. Where does she start in each case, which attributes help her choose and what does she want to do after comparing? Ask how she chooses a lock as well. Summarise the first release and open questions.
+Use interview-me. I’m the client commissioning the new feature. Ask me about a recent purchase where a shopper considered two products. Which detail helped them decide? Then ask about a purchase in another category. Ask one question at a time and summarise what the visitor wants to do after comparing, what the first release should cover and which questions remain open.
 ```
 
 [View example output · brief for the product comparison feature](/prototypes/bike-shop/index.html?lang=en&screen=catalog&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=briefing)
 
-The client confirms that price matters for every product. For lights the cyclist also compares lumens and run time on the highest setting, for bags capacity and mounting position, and for locks type and length. In the first release the cyclist chooses two distinct models in the same category. Comparing three at once remains an open question.
+The client confirms that in the first release a visitor chooses two distinct products from one category. Price matters for every product. The other attributes come from the brief and vary by category. Comparing three products at once remains an open question.
 
 ## Record the new agreement in the project spec
 
 Use [spec-driven-development](../skills/spec-driven-development.md) once the client approves comparing two models. The existing analysis describes how to order from a product page. Specify that shoppers can also order from the comparison and that either route should add the same item to the basket.
 
 ```prompt
-Use spec-driven-development. Record the approved feature ‘Compare two different models from the same category’ in our English product spec in Git. Use the nine sample products from the brief. Describe selection with zero, one and two models, removing a selection and the rows for each category. Take one acceptance example from Front lights to a confirmation showing one Route 800 at €69. In a second example, compare Frame 2 and Stuur 5 on price, litres and mount. Include a check of an existing product-page purchase. Link the previous analysis and record the open question about three at once.
+Use spec-driven-development. Record in our English product spec in Git how a shopper compares two products from one category and orders one. Describe what happens with zero, one and two products selected and how the shopper can replace a selection. Use the data from the brief for two acceptance examples. In the first, follow the chosen product from comparison to order confirmation. In the second, show which comparison rows change for a different category. Include a check of the existing purchase from a product page. Link the previous analysis. Leave comparing three products at once as an open question.
 ```
 
 [View example output · product spec for comparing models and ordering the chosen one](/prototypes/bike-shop/index.html?lang=en&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=spec)
 
-Check the spec against the [product data in the brief](briefing.md). Check that the order confirmation shows the chosen model, quantity and price. For the front light that lasts three hours on its highest setting, expect **1 × Route 800 at €69**. If the spec is in a separate repository, link the agreed commit to the implementation task.
+Check the spec against the [product data in the brief](briefing.md). Note the price of the product you plan to order. Once you choose it, the basket and confirmation should each show one unit of that product at that price. If the spec is in a separate repository, link the agreed commit to the implementation task.
 
 ## Design selection and comparison for a phone
 
-Use [design-spec](../skills/design-spec.md) when you know *what* the cyclist should be able to do and want to discuss with the client *where* the cyclist needs to tap.
+Use [design-spec](../skills/design-spec.md) when you know what a shopper wants to do and want to discuss with the client where the corresponding controls belong on a phone.
 
 ```prompt
 Use design-spec with the approved spec and existing category card. Write the design spec in English. Sketch the category on a phone with no selection, one model selected and two distinct models selected. Show how to replace a selection. Sketch the comparison first for lights, then for two bags. Keep each price, the two category attributes and the purchase button with the correct product. Reuse our existing purchase button and identify the product ID it passes.
@@ -62,19 +62,19 @@ Use design-spec with the approved spec and existing category card. Write the des
 
 [View example output · phone wireframe with a purchase button for each model](/prototypes/bike-shop/index.html?lang=en&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=design)
 
-Ask a colleague to point out the button in the phone wireframe for buying the light that lasts longest on its highest setting. Have them use that button in the demo. The basket should contain one of those lights, the Route 800 at €69.
+Ask a colleague to choose a product in the phone wireframe and point out its purchase button. Have them use that button in the demo. Does the basket show one unit of the chosen product at the price shown in the comparison?
 
 ## Review the feature in the clickable prototype
 
-Ask the client which light they would recommend for the early ride to school and why. Have them add their choice to the basket. Use [prototype-shell](../skills/prototype-shell.md) when you want to run this review using your own project’s components.
+Ask the client to compare two products in the prototype, explain which attribute helped them choose and add their choice to the basket. Use [prototype-shell](../skills/prototype-shell.md) when you want to run this review using your own project’s components.
 
 ```prompt
-Use prototype-shell to build the comparison in our project copy. Start on the shop page and let visitors choose any two products in each of the three categories. Show their category attributes and connect the purchase buttons to the existing basket and local test checkout. Give me a shareable phone view with Stad 400 and Route 800 and let me try a different pair from the shop.
+Use prototype-shell to build the comparison in our project copy. Start on the shop page and let visitors choose any two products in each category. Show the attributes from the brief and connect the purchase buttons to the existing basket and local test checkout. Give me a shareable phone view with the two products from the first acceptance example and let me try a different pair from the shop.
 ```
 
 [View example output · compare the run times of two front lights on a phone](/prototypes/bike-shop/index.html?lang=en&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project)
 
-Choose ‘Copy situation link’ for the front-light comparison. Open the copied link and check that the same two models appear side by side. [Select two bike bags next](/prototypes/bike-shop/index.html?lang=en&screen=catalog&role=cyclist&state=ready&record=bags&format=phone&scenario=buy-light&tutorial=existing-project). Select the 2-litre frame bag (Frame 2) and the 5-litre handlebar bag (Stuur 5). Open the comparison and choose ‘Add to basket’ under the handlebar bag. Check that the basket contains one Stuur 5 at €49.
+Choose ‘Copy situation link’ for the comparison. Open the copied link and check that the same two products appear side by side. [Try a different category](/prototypes/bike-shop/index.html?lang=en&screen=catalog&role=cyclist&state=ready&record=bags&format=phone&scenario=buy-light&tutorial=existing-project). Select two products there. In the comparison, choose ‘Add to basket’ under the one you want to order. Check that the basket contains one unit of that product at the price shown.
 
 ## Write the walkthrough for the client
 
@@ -105,7 +105,7 @@ In the first demo, let the client pick two models. Compare two lights, then two 
 Use [incremental-implementation](../skills/incremental-implementation.md) and [test-driven-development](../skills/test-driven-development.md) once the plan is approved.
 
 ```prompt
-Use incremental-implementation and test-driven-development. Start with a failing test for two selected lights and another for Frame 2 against Stuur 5. Check that any chosen pair in the category shows the correct data. Then connect the basket. Verify one Route 800 at €69 through to test confirmation and, starting with an empty basket, one Stuur 5 at €49. Also run the existing tests for adding an item from a product page.
+Use incremental-implementation and test-driven-development. Start with a failing test that compares two products from one category. Repeat the test with a pair from a different category. For each pair, check the attributes and values against the brief. Then connect the basket. Order one product from each pair, starting with an empty basket each time. Check that the basket and test confirmation show one unit of the chosen product at its price in the brief. Also run the existing tests for adding an item from a product page.
 ```
 
 [View example output · tests for the new and existing shopping journeys](/prototypes/bike-shop/index.html?lang=en&screen=basket&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=test-existing)

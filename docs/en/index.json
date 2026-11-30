@@ -11,7 +11,7 @@
   "language": "Language",
   "heroTopic": "Spec-driven development",
   "heroTitle": ["Engineering skills", "for AI agents."],
-  "heroIntro": "Give your AI agent your team’s way of working. Agree on what a feature should do, then use those same decisions to build and test it.",
+  "heroIntro": "Give your AI agent your team’s way of working. A spec records what you’re building, which constraints and technical choices apply, and how you’ll check that the feature works.",
   "browse": "Browse skills",
   "copy": "Copy",
   "copied": "Copied",

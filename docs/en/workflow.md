@@ -19,9 +19,11 @@ Ask the client what someone is trying to do today, where they get stuck and what
 
 ## Specify
 
-Give [spec-driven-development](skills/spec-driven-development.md) the confirmed brief. Describe the intended behaviour, what falls outside the change and one example the client can use to see whether the feature works. On an existing project, use [context-engineering](skills/context-engineering.md) to find the relevant code, decisions and tests.
+Give [spec-driven-development](skills/spec-driven-development.md) the confirmed brief. Describe who the feature is for, what they’ll be able to do and what falls outside this version. Record the constraints the solution must meet, the technical choices that are already settled and how you’ll check for success.
 
-Suppose someone wants to finish a form later. A testable agreement would be “If I save a draft and reopen it tomorrow, my answers are still there.” The client can confirm whether that meets their need, and the team knows what to test.
+Suppose someone wants to finish a form later. One constraint might be that only the owner can read the draft. If the project already has a storage service for private drafts, record the decision to reuse it. Make the success criterion observable with an example. Save ‘Test on Monday’, sign out and reopen the draft the next day with the same account. The text is still there. Open the same link with a different account and check that the text stays hidden.
+
+On an existing project, use [context-engineering](skills/context-engineering.md) to find the relevant code, decisions and tests. The skill page shows [what goes into a spec](skills/spec-driven-development.md#what-goes-into-a-spec) with a worked example.
 
 ## Review the prototype
 
