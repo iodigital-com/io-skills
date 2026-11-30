@@ -37,9 +37,9 @@ Zodra de klant de kooproute bevestigt, leg je met [spec-driven-development](../s
 ```prompt
 Gebruik spec-driven-development. Lees briefing.md en schrijf de Engelstalige productspec in spec/product-comparison.md. Beschrijf hoe een webshopbezoeker twee producten uit dezelfde categorie vergelijkt en er één bestelt.
 
-Gebruik twee acceptatievoorbeelden uit de briefing. Controleer in het eerste of de winkelmand en de bestelbevestiging elk één exemplaar van het gekozen product tonen tegen de prijs uit de vergelijking. Kies in het tweede twee producten uit een andere categorie en vergelijk hun prijs en inhoud in liters.
+Werk met de briefing twee acceptatievoorbeelden uit. In het eerste bestelt de bezoeker één van de vergeleken producten. Beschrijf wat er dan in de winkelmand en op de bevestiging moet staan. Kies voor het tweede voorbeeld een andere categorie. Laat zien welke eigenschappen de bezoeker daar naast elkaar wil zien en haal de bijbehorende waarden uit de briefing.
 
-Leg vast dat de checkout lokaal werkt met fictieve gegevens, dat de webshop HTML, CSS en JavaScript-modules gebruikt en dat je de browsertests met Playwright uitvoert. Noteer als open vraag of bezoekers drie producten tegelijk willen vergelijken.
+Leg vast dat de checkout lokaal werkt met fictieve gegevens, dat de webshop HTML, CSS en JavaScript-modules gebruikt en dat je de browsertests met Playwright uitvoert. Neem de open vragen uit de briefing over.
 ```
 
 [Bekijk voorbeeldoutput · productspec met acceptatievoorbeelden](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=spec)
@@ -75,7 +75,7 @@ De voorbeeldoutput opent een vergelijking. [Probeer een andere categorie](/proto
 Stel dat een winkelmedewerker tijdens de review “3 hours” leest en vraagt bij welke stand dat hoort. De klant wil dat de meetstand ook na het scrollen bij elke waarde leesbaar blijft. Leg deze verfijning eerst vast met [spec-driven-development](../skills/spec-driven-development.md).
 
 ```prompt
-Gebruik spec-driven-development om deze bevestigde beslissing in spec/product-comparison.md te verwerken. Op een telefoon staat de meetstand direct bij de brandduur van elke lamp, bijvoorbeeld ‘3 hours on the highest setting’. Voeg een acceptatievoorbeeld voor beide modellen toe. Werk vervolgens met design-spec en prototype-shell de schets en de mobiele vergelijking in de projectkopie bij.
+Gebruik spec-driven-development. Vraag me welke eigenschap na het scrollen onduidelijk werd en welke toelichting de klant erbij wil zien. Leg de beslissing vast in spec/product-comparison.md met een acceptatievoorbeeld voor de mobiele vergelijking. Werk vervolgens met design-spec en prototype-shell de schets en de vergelijking in de projectkopie bij.
 ```
 
 [Bekijk voorbeeldoutput · afspraak over de brandduur op de hoogste stand](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=output&example=review-decision)
@@ -83,7 +83,7 @@ Gebruik spec-driven-development om deze bevestigde beslissing in spec/product-co
 Open de vergelijking op een telefoon en scroll naar de brandduur. Blijft bij beide waarden zichtbaar op welke stand ze zijn gemeten? Wil de klant de ervaring achteraf aan collega's laten zien? Kopieer de gecontroleerde link naar deze vergelijking en vervang `<reviewlink>` in deze optionele prompt voor [functional-analysis](../skills/functional-analysis.md).
 
 ```prompt
-Gebruik functional-analysis met spec/product-comparison.md. Schrijf in spec/FA.md een korte Nederlandse uitleg voor de winkelmedewerker die de koopflow wil demonstreren. Gebruik de zichtbare labels. Zet <reviewlink> naast de stap waar de bezoeker de brandduur vergelijkt. Open de link in een nieuwe sessie om te controleren dat de juiste vergelijking verschijnt.
+Gebruik functional-analysis met spec/product-comparison.md. Schrijf in spec/FA.md een korte Nederlandse uitleg voor de winkelmedewerker die de koopflow wil demonstreren. Gebruik de zichtbare labels. Zet <reviewlink> bij de stap die tijdens de review is besproken. Open de link in een nieuwe sessie en controleer of de medewerker meteen de bedoelde vergelijking ziet.
 ```
 
 [Bekijk voorbeeldoutput · functionele uitleg voor de klant](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=fa)
@@ -105,7 +105,7 @@ De eerste taak is klein genoeg als je twee producten vanuit de categorie kunt se
 Gebruik [incremental-implementation](../skills/incremental-implementation.md) na goedkeuring van het plan. Met [test-driven-development](../skills/test-driven-development.md) maak je eerst duidelijk welk gedrag in de werkende app nog ontbreekt.
 
 ```prompt
-Gebruik incremental-implementation en test-driven-development in app/. Schrijf eerst een falende gedragstest voor de twee vergelijkingen uit de spec. Controleer per paar of de categorie de juiste rijen bepaalt en of de prijs en de waarden in elke kolom overeenkomen met dat product in de briefing. Bouw deze stap, draai de tests opnieuw en geef me het testcommando.
+Gebruik incremental-implementation en test-driven-development in app/. Schrijf eerst een falende gedragstest voor de twee vergelijkingen uit de spec. Controleer per paar of de rijen bij de categorie horen en of elke kolom de waarden van het juiste product uit de briefing toont. Bouw deze stap, draai de tests opnieuw en geef me het testcommando.
 ```
 
 [Bekijk voorbeeldoutput · gedragstest voor de vergelijkingsrijen](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=output&example=test-compare)
@@ -113,7 +113,7 @@ Gebruik incremental-implementation en test-driven-development in app/. Schrijf e
 Controleer beide schermen op telefoonbreedte met de [productgegevens uit de briefing](briefing.md). Kies vervolgens een ander paar uit één categorie. Verschijnen de gegevens van precies die twee producten?
 
 ```prompt
-Gebruik test-driven-development om de bestelling uit het eerste acceptatievoorbeeld te testen. Begin met een lege mand, vergelijk twee producten en kies bij één ervan ‘Add to basket’. Controleer dat de mand precies één exemplaar van het gekozen product bevat voor de prijs uit de briefing. Rond de lokale testbestelling af met fictieve gegevens en controleer hetzelfde artikel, aantal en bedrag op de bevestiging. Laat eerst de fout zien, bouw de interactie en draai ook de vergelijkingstests opnieuw.
+Gebruik test-driven-development om de bestelling uit het eerste acceptatievoorbeeld te testen. Begin met een lege mand, vergelijk twee producten en voeg één ervan toe. Controleer dat de mand precies één exemplaar van het gekozen product bevat. Rond de lokale testbestelling af en controleer of de bevestiging overeenkomt met de verwachte bestelling uit de spec. Laat eerst de fout zien, bouw de interactie en draai ook de vergelijkingstests opnieuw.
 ```
 
 [Bekijk voorbeeldoutput · test of alleen het gekozen model op de bevestiging staat](/prototypes/bike-shop/index.html?lang=nl&screen=confirmation&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&doc=output&example=test-order)
@@ -123,7 +123,7 @@ Gebruik test-driven-development om de bestelling uit het eerste acceptatievoorbe
 Wanneer de tests slagen, gebruik je [code-review-and-quality](../skills/code-review-and-quality.md). Laat de reviewer het gekozen product volgen van de vergelijking tot de bevestiging.
 
 ```prompt
-Gebruik code-review-and-quality op de wijziging in app/. Vergelijk de implementatie en tests met spec/product-comparison.md. Controleer de vergelijkingsrijen per categorie, de product-ID achter elke bestelknop en de bron van het bedrag op de bevestiging. Geef per bevinding de plek in de code, het gevolg voor de bezoeker en een manier om het te reproduceren.
+Gebruik code-review-and-quality op de wijziging in app/. Vergelijk de implementatie en tests met spec/product-comparison.md. Controleer of de rijen bij de gekozen categorie horen. Volg de keuze van de bezoeker door de code en controleer of de mand en de bevestiging de bijbehorende bestelgegevens tonen. Geef per bevinding de plek in de code, het gevolg voor de bezoeker en een manier om het te reproduceren.
 ```
 
 [Bekijk voorbeeldoutput · codereview van vergelijking, mand en bevestiging](/prototypes/bike-shop/index.html?lang=nl&screen=basket&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&doc=output&example=review)
@@ -135,7 +135,7 @@ Los bevindingen over de afgesproken werking op en draai de betrokken tests opnie
 Gebruik [shipping-and-launch](../skills/shipping-and-launch.md) wanneer je iemand anders de geteste versie wilt laten beoordelen.
 
 ```prompt
-Gebruik shipping-and-launch voor de lokale overdracht. Loop de koopflow op een telefoon door vanaf de winkel. Bestel één van de twee vergeleken koplampen en controleer op de bevestiging het gekozen model, aantal en bedrag. Vergelijk daarna twee fietstassen en twee sloten en controleer of de eigenschappen per categorie kloppen. Koppel elk acceptatiepunt aan een waarneming of test, noteer versie en startinstructies en geef aan welke beslissing nog bij de klant ligt.
+Gebruik shipping-and-launch voor de lokale overdracht. Doorloop de acceptatievoorbeelden uit de spec op een telefoon. Bestel vanuit de vergelijking één product en toets de bevestiging aan de verwachte bestelling. Wissel van categorie en controleer of de vergelijking de eigenschappen uit de briefing toont. Koppel elk acceptatiepunt aan een waarneming of test, noteer versie en startinstructies en geef aan welke beslissing nog bij de klant ligt.
 ```
 
 [Bekijk voorbeeldoutput · overdracht van de geteste koopflow](/prototypes/bike-shop/index.html?lang=nl&screen=confirmation&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&doc=output&example=handover)

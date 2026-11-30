@@ -4,7 +4,7 @@ Measure where time is spent when a screen starts slowly, a list stutters or a qu
 
 ## Example prompt
 
-> Our activity list opens quickly with twenty rows, but with a thousand rows there’s a long delay before I can scroll. Measure both cases on the same phone, identify where the time goes and repeat the slow case after one targeted change.
+> When the activity list is long, I have to wait before I can scroll. Compare a short list with one that reproduces the delay. Record the row count for each, measure both on the same phone and repeat the slow case after one targeted change.
 
 ## What do you get?
 

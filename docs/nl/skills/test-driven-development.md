@@ -4,7 +4,7 @@ Begin bij het resultaat dat je wilt kunnen aantonen wanneer je een fout herstelt
 
 ## Voorbeeldvraag
 
-> Een uitnodiging is 24 uur geldig. Schrijf eerst een test met een vaste klok voor een uitnodiging die gisteren om 10.00 uur is verstuurd. Om 09.59 uur werkt ze nog, om 10.00 uur is ze verlopen. Laat de test falen, pas de geldigheidscontrole aan en voer hem opnieuw uit.
+> Neem de geldigheidstermijn uit onze spec. Schrijf een test met een vaste klok die laat zien dat een uitnodiging vlak vóór het vervalmoment nog werkt en op het vervalmoment verlopen is. Laat de test falen, pas de geldigheidscontrole aan en voer de test opnieuw uit.
 
 ## Wat krijg je?
 

@@ -4,7 +4,7 @@ Gebruik deze skill om een schermindeling te beschrijven met een tekstwireframe. 
 
 ## Voorbeeldvraag
 
-> Schets een vergelijkingsscherm voor twee producten met eigenschappen zoals gewicht en afmetingen. Het ene product weegt bijvoorbeeld 800 g, het andere 1,2 kg. Laat voor telefoon en desktop zien hoe de gebruiker per eigenschap de waarden kan vergelijken en kan aflezen welke waarde bij welk product hoort.
+> Schets een vergelijkingsscherm voor twee producten uit de briefing. Gebruik de eigenschappen die de bezoeker volgens de spec wil vergelijken. Laat op telefoon en desktop zien welke waarde bij welk product hoort en hoe de bezoeker de verschillen herkent.
 
 ## Wat krijg je?
 

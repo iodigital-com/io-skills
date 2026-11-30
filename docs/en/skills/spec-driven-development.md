@@ -16,7 +16,7 @@ A constraint limits the possible solutions for this feature. A success criterion
 
 ## Example prompt
 
-> Use our brief to write a spec for session registration. Include the ten-place limit and the tools we already use for forms and storage. Give an acceptance example for two colleagues booking the last place at the same time. Record the waiting list as an open question.
+> Use our brief to write a spec for session registration. Include the agreed capacity limit and the tools we already use for forms and storage. Give an acceptance example for two colleagues trying to book the last place at the same time. Record what the organiser still needs to decide.
 
 ## What do you get?
 

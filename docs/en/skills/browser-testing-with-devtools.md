@@ -4,7 +4,7 @@ Inspect a screen while it runs. With a connected Chrome DevTools MCP server, you
 
 ## Example prompt
 
-> Open the task list at phone width and filter by ‘Open’. Reload the page. Check that the filter stays selected and only open tasks appear. If the results differ, record the URL and the network request.
+> Open the task list at phone width and choose a status filter that matches some of the tasks. Reload the page. Check that the filter stays selected and that every visible task has the chosen status. If the results differ, record the URL and the network request.
 
 ## What do you get?
 

@@ -4,7 +4,7 @@ Controleer het gebruik van een bibliotheek of framework aan de hand van officië
 
 ## Voorbeeldvraag
 
-> Na herladen verliest onze zoekpagina het gekozen filter. Zoek de routerversie op in het project en controleer in de officiële documentatie hoe die versie queryparameters ondersteunt. Toon hoe we het filter ‘Open’ kunnen bewaren in een deelbare URL en link naar de bron.
+> Na herladen verliest onze zoekpagina het gekozen filter. Zoek de routerversie op in het project en controleer in de officiële documentatie hoe die versie queryparameters ondersteunt. Toon hoe we de gekozen filterwaarde kunnen bewaren in een deelbare URL en link naar de bron.
 
 ## Wat krijg je?
 

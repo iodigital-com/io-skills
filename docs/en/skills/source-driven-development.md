@@ -4,7 +4,7 @@ Check how to use a library or framework against the official documentation for t
 
 ## Example prompt
 
-> Our search page loses its selected filter after a reload. Find the router version in the project and check its official documentation for query parameter support. Show how to preserve the ‘Open’ filter in a shareable URL and link to the source.
+> Our search page loses its selected filter after a reload. Find the router version in the project and check its official documentation for query parameter support. Show how to preserve the selected filter value in a shareable URL and link to the source.
 
 ## What do you get?
 

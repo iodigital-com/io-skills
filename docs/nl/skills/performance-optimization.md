@@ -4,7 +4,7 @@ Meet waar tijd verloren gaat als een scherm traag opstart, een lijst hapert of e
 
 ## Voorbeeldvraag
 
-> Onze activiteitenlijst opent snel met twintig regels, maar met duizend regels duurt het lang voordat ik kan scrollen. Meet beide gevallen op dezelfde telefoon, bepaal waar de tijd naartoe gaat en herhaal de trage meting na één gerichte wijziging.
+> Bij een lange activiteitenlijst moet ik wachten voordat ik kan scrollen. Vergelijk een korte lijst met een lijst die de vertraging reproduceert. Noteer het aantal regels in beide lijsten, meet op dezelfde telefoon en herhaal de trage meting na één gerichte wijziging.
 
 ## Wat krijg je?
 

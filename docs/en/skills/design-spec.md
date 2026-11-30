@@ -4,7 +4,7 @@ Use this skill to describe a screen layout with a text wireframe. The designer, 
 
 ## Example prompt
 
-> Sketch a comparison screen for two products with attributes such as weight and dimensions. For example, one product weighs 800 g and the other weighs 1.2 kg. Show how a user can compare the values for each attribute and tell which value belongs to which product on both phone and desktop.
+> Sketch a comparison screen for two products from the brief. Use the attributes the visitor needs to compare according to the spec. Show how the visitor can tell which value belongs to each product and spot the differences on both phone and desktop.
 
 ## What do you get?
 

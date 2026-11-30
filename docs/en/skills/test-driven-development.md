@@ -4,7 +4,7 @@ Start with the outcome you want to demonstrate when fixing a defect or changing 
 
 ## Example prompt
 
-> An invitation is valid for 24 hours. First write a test with a fixed clock for an invitation sent yesterday at 10:00. At 09:59 it still works, at 10:00 it has expired. Show the test failing, update the expiry check and rerun it.
+> Use the invitation’s validity period from our spec. Write a test with a fixed clock to show that the invitation still works just before expiry and has expired at the cutoff. Show the test failing, update the expiry check and rerun it.
 
 ## What do you get?
 

@@ -37,9 +37,9 @@ Once the client confirms the shopping journey, use [spec-driven-development](../
 ```prompt
 Use spec-driven-development. Read briefing.md and write the product spec in English in spec/product-comparison.md. Describe how a shop visitor compares two products from the same category and orders one.
 
-Use two acceptance examples from the brief. In the first, check that the basket and order confirmation each show one unit of the chosen product at the price shown in the comparison. In the second, choose two products from another category and compare their prices and capacities in litres.
+Write two acceptance examples using the brief. In the first, the visitor orders one of the products they compared. Describe what should then appear in the basket and on the confirmation. Choose another category for the second example. Show which attributes the visitor wants to see side by side and use the values from the brief.
 
-Document the local checkout with fictional details, the shop’s HTML, CSS and JavaScript modules, and the browser tests with Playwright. Leave comparing three products at once as an open question.
+Document the local checkout with fictional details, the shop’s HTML, CSS and JavaScript modules, and the browser tests with Playwright. Include any questions the brief leaves open.
 ```
 
 [View example output · product spec with acceptance examples](/prototypes/bike-shop/index.html?lang=en&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=spec)
@@ -75,7 +75,7 @@ The example output opens a comparison. [Try another category](/prototypes/bike-s
 Suppose a member of the shop team reads “3 hours” during the review and asks which setting that refers to. The client wants the setting to stay next to each value even after scrolling. Record this refinement first with [spec-driven-development](../skills/spec-driven-development.md).
 
 ```prompt
-Use spec-driven-development to record this confirmed decision in spec/product-comparison.md. On a phone, each light shows the setting directly beside the run time, for example ‘3 hours on the highest setting’. Add an acceptance example for both models. Then use design-spec and prototype-shell to update the sketch and the mobile comparison in the project copy.
+Use spec-driven-development. Ask me which attribute became unclear after scrolling and what context the client wants to see beside it. Record the decision in spec/product-comparison.md with an acceptance example for the mobile comparison. Then use design-spec and prototype-shell to update the sketch and the comparison in the project copy.
 ```
 
 [View example output · review decision on run time at the highest setting](/prototypes/bike-shop/index.html?lang=en&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=output&example=review-decision)
@@ -83,7 +83,7 @@ Use spec-driven-development to record this confirmed decision in spec/product-co
 Open the comparison at phone width and scroll to run time. Can you still see which setting was used for each value? Does the client want to show the journey to colleagues after the review? Copy the verified link to this comparison and replace `<review-link>` in this optional prompt for [functional-analysis](../skills/functional-analysis.md).
 
 ```prompt
-Use functional-analysis with spec/product-comparison.md. In spec/FA.md, write a short explanation in English for a shop colleague demonstrating the shopping journey. Use the labels shown on screen. Place <review-link> beside the step where the visitor compares run times. Open the link in a fresh session to check that it shows the right comparison.
+Use functional-analysis with spec/product-comparison.md. In spec/FA.md, write a short explanation in English for a shop colleague demonstrating the shopping journey. Use the labels shown on screen. Place <review-link> beside the step discussed in the review. Open the link in a fresh session and check that it takes the colleague straight to the intended comparison.
 ```
 
 [View example output · comparison walkthrough for the client](/prototypes/bike-shop/index.html?lang=en&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=fa)
@@ -105,7 +105,7 @@ The first task is small enough if you can select two products in a category and 
 Use [incremental-implementation](../skills/incremental-implementation.md) once the plan is approved. With [test-driven-development](../skills/test-driven-development.md), first show which behaviour is still missing in the working app.
 
 ```prompt
-Use incremental-implementation and test-driven-development in app/. Start with a failing behaviour test for the two comparisons in the spec. For each pair, check that the rows match the category and that the price and values in each column match that product in the brief. Build this step, rerun the tests and give me the test command.
+Use incremental-implementation and test-driven-development in app/. Start with a failing behaviour test for the two comparisons in the spec. For each pair, check that the rows match the category and each column shows the values for the correct product from the brief. Build this step, rerun the tests and give me the test command.
 ```
 
 [View example output · behaviour test for the comparison rows](/prototypes/bike-shop/index.html?lang=en&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&doc=output&example=test-compare)
@@ -113,7 +113,7 @@ Use incremental-implementation and test-driven-development in app/. Start with a
 Check both phone views against the [product data in the brief](briefing.md). Then choose a different pair within one category. Do you see the details for exactly those two products?
 
 ```prompt
-Use test-driven-development to test the purchase from the first acceptance example. Start with an empty basket, compare two products and choose ‘Add to basket’ for one of them. Check that the basket contains exactly one unit of the chosen product at the price in the brief. Complete the local test order with fictional details and check the same item, quantity and price on the confirmation. Show the failure first, implement the interaction and rerun the comparison tests too.
+Use test-driven-development to test the purchase from the first acceptance example. Start with an empty basket, compare two products and add one of them. Check that the basket contains exactly one unit of the chosen product. Complete the local test order and check that the confirmation matches the expected order in the spec. Show the failure first, implement the interaction and rerun the comparison tests too.
 ```
 
 [View example output · test that only the chosen model reaches confirmation](/prototypes/bike-shop/index.html?lang=en&screen=confirmation&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&doc=output&example=test-order)
@@ -123,7 +123,7 @@ Use test-driven-development to test the purchase from the first acceptance examp
 Once the tests pass, use [code-review-and-quality](../skills/code-review-and-quality.md). Ask the reviewer to follow the chosen product from comparison to confirmation.
 
 ```prompt
-Use code-review-and-quality on the change in app/. Compare the implementation and tests with spec/product-comparison.md. Check the comparison rows for each category, the product ID behind each purchase button and where the confirmation gets its total. For each finding, give its location in the code, its effect on the visitor and a way to reproduce it.
+Use code-review-and-quality on the change in app/. Compare the implementation and tests with spec/product-comparison.md. Check that the rows match the selected category. Trace the visitor’s choice through the code and check that the basket and confirmation show the corresponding order details. For each finding, give its location in the code, its effect on the visitor and a way to reproduce it.
 ```
 
 [View example output · code review of the comparison, basket and confirmation](/prototypes/bike-shop/index.html?lang=en&screen=basket&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&doc=output&example=review)
@@ -135,7 +135,7 @@ Fix findings about the agreed behaviour and rerun the affected tests. If compari
 Use [shipping-and-launch](../skills/shipping-and-launch.md) when someone else needs to assess the tested version.
 
 ```prompt
-Use shipping-and-launch for the local handover. Start the shopping journey on the shop page at phone width. Order one of the two lights you compared and check the selected model, quantity and price on the confirmation. Then compare two bags and two locks and check the attributes for each category. Connect each acceptance point to an observation or test, record the version and start instructions, and identify the decision still with the client.
+Use shipping-and-launch for the local handover. Walk through the acceptance examples from the spec on a phone. Order one product from the comparison and check the confirmation against the expected order. Switch categories and check that the comparison shows the attributes from the brief. Connect each acceptance point to an observation or test, record the version and start instructions, and identify the decision still with the client.
 ```
 
 [View example output · handover of the tested shopping journey](/prototypes/bike-shop/index.html?lang=en&screen=confirmation&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&doc=output&example=handover)

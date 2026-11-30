@@ -33,7 +33,7 @@ npx skills list
 Start a new session with your chosen agent in that project folder. If you installed `design-spec`, try this prompt.
 
 ```prompt
-Use design-spec to sketch a task list on a phone. The task ‘Review the report’ is open and ‘Share the agenda’ is complete. Show how someone views only open tasks and then returns to the full list.
+Use design-spec to sketch a task list on a phone. Include an open task and a completed task. Show how someone views only open tasks and then returns to the full list.
 ```
 
 Can you point out the active filter, the task it shows and the action that brings both tasks back into view?

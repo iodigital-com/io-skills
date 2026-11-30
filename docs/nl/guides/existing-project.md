@@ -21,7 +21,7 @@ Heb je een werkende app zonder spec of prototype? Gebruik de [startprompt voor e
 Gebruik [context-engineering](../skills/context-engineering.md) voordat je bepaalt waar de vergelijker moet komen. Je wilt weten welke productgegevens de webshop al heeft en hoe een productpagina iets aan de mand toevoegt.
 
 ```prompt
-Gebruik context-engineering. Volg in onze webshop een bestaande aankoop vanaf de winkel via categorie en productpagina tot mand en testbevestiging. Zoek de huidige actie ‘Add to basket’ en haar test. Waar staan product-ID en prijs? Welke velden heeft de catalogus voor de brandduur van koplampen, inhoud en bevestiging van tassen, type en lengte van sloten? Vergelijk wat je vindt met onze Git-spec of Confluence-analyse. Geef per ontbrekend gegeven aan wie het kan bevestigen.
+Gebruik context-engineering. Volg in onze webshop een bestaande aankoop van de productpagina tot de bestelbevestiging. Zoek hoe de productpagina het gekozen artikel aan de mand toevoegt en welke test dat controleert. Ga voor elke eigenschap uit de briefing na waar de webshop de gegevens vandaan haalt. Vergelijk je bevindingen met onze Git-spec of Confluence-analyse. Welke gegevens ontbreken of spreken elkaar tegen, en wie kan daar uitsluitsel over geven?
 ```
 
 [Bekijk voorbeeldoutput · huidige kooproute en beschikbare productgegevens](/prototypes/bike-shop/index.html?lang=nl&screen=catalog&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=context)
@@ -45,7 +45,7 @@ De klant bevestigt dat de bezoeker in de eerste versie twee verschillende produc
 Gebruik [spec-driven-development](../skills/spec-driven-development.md) zodra de klant het vergelijken van twee modellen goedkeurt. De bestaande analyse beschrijft hoe je vanaf een productpagina bestelt. Leg in de spec vast dat je straks ook vanuit de vergelijking kunt bestellen en dat beide routes hetzelfde artikel in de mand moeten leggen.
 
 ```prompt
-Gebruik spec-driven-development. Leg in onze Engelstalige productspec in Git vast hoe een webshopbezoeker twee producten uit één categorie vergelijkt en er één bestelt. Beschrijf wat er mogelijk is bij nul, één en twee geselecteerde producten en hoe de bezoeker een keuze vervangt. Werk met de gegevens uit de briefing twee acceptatievoorbeelden uit. Volg in het eerste het gekozen product van de vergelijking tot op de bestelbevestiging. Toon in het tweede welke vergelijkingsrijen veranderen bij een andere categorie. Controleer ook de bestaande kooproute via de productpagina. Verwijs naar de eerdere analyse en noteer als open vraag of bezoekers drie producten tegelijk willen vergelijken.
+Gebruik spec-driven-development. Leg in onze Engelstalige productspec in Git vast hoe een webshopbezoeker twee producten uit één categorie vergelijkt en er één bestelt. Beschrijf wat er mogelijk is bij nul, één en twee geselecteerde producten en hoe de bezoeker een keuze vervangt. Werk met de gegevens uit de briefing twee acceptatievoorbeelden uit. Volg in het eerste het gekozen product van de vergelijking tot op de bestelbevestiging. Toon in het tweede welke vergelijkingsrijen veranderen bij een andere categorie. Controleer ook de bestaande kooproute via de productpagina. Verwijs naar de eerdere analyse en noteer welke beslissingen uit de briefing nog openstaan.
 ```
 
 [Bekijk voorbeeldoutput · productspec met een voorbeeldbestelling vanuit de vergelijking](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=spec)
@@ -57,7 +57,7 @@ Toets de spec met de [productgegevens uit de briefing](briefing.md). Noteer voor
 Gebruik [design-spec](../skills/design-spec.md) als duidelijk is wat een webshopbezoeker wil doen en je met de klant wilt bespreken waar de bijbehorende acties op een telefoon komen.
 
 ```prompt
-Gebruik design-spec met de goedgekeurde spec en de bestaande categoriekaart. Schrijf de designspec in het Engels. Schets op telefoonbreedte de categorie zonder selectie, met één gekozen model en met twee verschillende modellen geselecteerd. Toon hoe je een keuze vervangt. Schets de vergelijking eerst voor de koplampen, daarna voor twee tassen. Houd de prijs, de twee categorie-eigenschappen en de bestelknop bij hetzelfde product. Hergebruik onze bestaande bestelknop en wijs aan welke product-ID ze doorgeeft.
+Gebruik design-spec met de goedgekeurde spec en de bestaande categoriekaart. Schrijf de designspec in het Engels. Schets op telefoonbreedte de categorie zonder selectie, met één gekozen product en met twee verschillende producten geselecteerd. Toon hoe je een keuze vervangt. Schets voor beide acceptatievoorbeelden de vergelijking met de eigenschappen uit de spec. Maak per product duidelijk welke waarden erbij horen en met welke bestaande bestelknop je het aan de mand toevoegt.
 ```
 
 [Bekijk voorbeeldoutput · telefoonschets met een bestelknop per model](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=design)
@@ -81,7 +81,7 @@ Kies ‘Copy situation link’ bij de vergelijking. Open de gekopieerde link en 
 Gebruik [functional-analysis](../skills/functional-analysis.md) als de klant een korte functionele uitleg bij het prototype wil. Geef de agent de goedgekeurde spec en de zojuist gecontroleerde situatielink. Je kunt ook meteen doorgaan naar de bouwplanning.
 
 ```prompt
-Gebruik functional-analysis. Vul de bestaande uitleg van onze webshop aan voor een winkelmedewerker die de nieuwe vergelijker wil demonstreren. Beschrijf hoe een bezoeker vanuit ‘Front lights’ twee producten selecteert, hun brandduur vergelijkt en één model kiest. Zet de meegegeven situatielink bij de vergelijking en geef een concreet herkenningspunt in de mand. Gebruik de knopteksten uit het prototype.
+Gebruik functional-analysis. Vul de bestaande uitleg van onze webshop aan voor een winkelmedewerker die de vergelijker wil demonstreren. Gebruik het acceptatievoorbeeld uit de spec dat bij de meegegeven situatielink hoort. Beschrijf hoe een bezoeker twee producten selecteert, de verschillen bekijkt en het gekozen product terugvindt in de mand. Zet de link bij de vergelijkingsstap en gebruik de knopteksten uit het prototype.
 ```
 
 [Bekijk voorbeeldoutput · functionele uitleg voor de klant](/prototypes/bike-shop/index.html?lang=nl&screen=compare&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=fa)
@@ -93,7 +93,7 @@ Een collega moet vanuit de uitleg de vergelijking kunnen openen en in de winkelm
 Gebruik [planning-and-task-breakdown](../skills/planning-and-task-breakdown.md) als de klant de eerste versie heeft kunnen beoordelen. De uitbreiding raakt een bestaand scherm én introduceert een nieuw scherm. Plan ze zo dat je tussendoor iets kunt demonstreren.
 
 ```prompt
-Gebruik planning-and-task-breakdown. Maak uit de Git-spec en de bestaande componenten twee demonstreerbare bouwstappen. Begin met selectie vanuit een categorie en vergelijking met de eigen rijen. Gebruik koplampen en fietstassen bij de eerste demo. Sluit in de tweede stap de bestelknop aan op de bestaande mand en testcheckout. Noem per stap de bestanden, een zichtbare uitkomst en een bestaande kooproute die we opnieuw moeten proberen.
+Gebruik planning-and-task-breakdown. Plan met de Git-spec en de bestaande componenten twee demonstraties. Laat in de eerste zien hoe een bezoeker twee producten selecteert en hoe de vergelijking verandert bij een andere categorie uit de spec. Sluit in de tweede de bestelknop aan op de bestaande mand en testcheckout. Noem per stap de betrokken bestanden, een zichtbare uitkomst en een bestaande kooproute om opnieuw te testen.
 ```
 
 [Bekijk voorbeeldoutput · bouwplan voor de vergelijker en bestaande mand](/prototypes/bike-shop/index.html?lang=nl&screen=catalog&role=cyclist&state=ready&record=lights&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=plan-existing)
@@ -105,7 +105,7 @@ Laat bij de eerste demonstratie de klant zelf twee modellen kiezen. Vergelijk ee
 Gebruik [incremental-implementation](../skills/incremental-implementation.md) en [test-driven-development](../skills/test-driven-development.md) zodra het plan is goedgekeurd.
 
 ```prompt
-Gebruik incremental-implementation en test-driven-development. Begin met een falende test die twee producten uit één categorie vergelijkt. Herhaal de test met een paar uit een andere categorie. Controleer voor elk paar de getoonde eigenschappen en waarden aan de hand van de briefing. Sluit daarna de mand aan. Bestel per paar één product vanuit een lege mand. Controleer of mand en testbevestiging één exemplaar van het gekozen product tegen de prijs uit de briefing tonen. Draai ook de bestaande tests voor toevoegen vanaf een productpagina.
+Gebruik incremental-implementation en test-driven-development. Begin met een falende test die twee producten uit één categorie vergelijkt. Herhaal de test met een paar uit een andere categorie. Controleer voor elk paar de getoonde eigenschappen en waarden aan de hand van de briefing. Sluit daarna de mand aan. Bestel per paar één product vanuit een lege mand. Controleer of de mand en de testbevestiging precies één exemplaar van het gekozen product tonen met de bestelgegevens die de spec voorschrijft. Draai ook de bestaande tests voor toevoegen vanaf een productpagina.
 ```
 
 [Bekijk voorbeeldoutput · tests van de nieuwe en bestaande kooproutes](/prototypes/bike-shop/index.html?lang=nl&screen=basket&role=cyclist&state=ready&record=route-800&format=phone&scenario=buy-light&tutorial=existing-project&doc=output&example=test-existing)

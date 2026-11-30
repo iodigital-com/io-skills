@@ -16,7 +16,7 @@ Een randvoorwaarde begrenst de mogelijke oplossingen voor deze feature. Een succ
 
 ## Voorbeeldvraag
 
-> Schrijf op basis van onze briefing een spec voor de inschrijving. Neem de limiet van tien plaatsen en de bestaande formulier- en opslagtechniek mee. Geef een acceptatievoorbeeld voor twee collega’s die tegelijk de laatste plaats boeken. Zet de wachtlijst bij de open vragen.
+> Schrijf op basis van onze briefing een spec voor de inschrijving. Neem de afgesproken capaciteitsgrens en de bestaande formulier- en opslagtechniek mee. Geef een acceptatievoorbeeld voor twee collega’s die tegelijk de laatste plaats proberen te boeken. Noteer wat de organisator nog moet beslissen.
 
 ## Wat krijg je?
 

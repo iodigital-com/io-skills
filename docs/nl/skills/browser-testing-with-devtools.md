@@ -4,7 +4,7 @@ Onderzoek een scherm terwijl het draait. Met een aangesloten Chrome DevTools MCP
 
 ## Voorbeeldvraag
 
-> Open de takenlijst op telefoonbreedte en filter op ‘Open’. Vernieuw de pagina. Controleer of het filter actief blijft en alleen open taken verschijnen. Noteer de URL en de netwerkrequest als de resultaten afwijken.
+> Open op telefoonbreedte een lijst met taken in verschillende statussen. Kies één status als filter en vernieuw de pagina. Controleer of het filter actief blijft en of elke zichtbare taak de gekozen status heeft. Noteer de URL en de netwerkrequest als de resultaten afwijken.
 
 ## Wat krijg je?
 
